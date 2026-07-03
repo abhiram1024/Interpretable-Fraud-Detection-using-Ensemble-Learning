@@ -1,0 +1,34 @@
+# Data — Kaggle competition data cannot be redistributed publicly
+data/raw/
+data/processed/
+
+# Trained model artifacts (derived from competition data)
+models/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
